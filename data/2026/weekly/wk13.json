@@ -1,0 +1,166 @@
+{
+  "season": 2026,
+  "week": 13,
+  "captured_at": "2026-11-30T21:40:00-05:00",
+  "complete": false,
+  "note": "Lineup set Mon 2026-11-30 night (week 12 MNF in progress). Byes: Hall (NYJ), Lamar + Pierce (IR). Thursday: Butker + Chiefs (KC). Opponent labels are the Yahoo team id; ours is 7.",
+  "matchup": {
+    "opponent": "Team 01",
+    "opponent_name": "Chase Me",
+    "my_score": 0.0,
+    "opp_score": 0.0,
+    "my_proj": 94.88,
+    "opp_proj": 97.39,
+    "win_prob": null,
+    "proj_note": "Roster page after edits; before 83.84 (Hall on bye in RB). Chase Me 8-3, 1st."
+  },
+  "players": [
+    {
+      "slot": "QB",
+      "player": "Tyler Shough",
+      "proj": 17.22,
+      "status": "pending",
+      "game": "Sun 1:00 vs GB",
+      "flag": "Q"
+    },
+    {
+      "slot": "RB",
+      "player": "Christian McCaffrey",
+      "proj": 16.94,
+      "status": "pending",
+      "game": "Sun 1:00"
+    },
+    {
+      "slot": "RB",
+      "player": "Aaron Jones Sr.",
+      "proj": 9.0,
+      "status": "pending",
+      "game": "Sun 4:25 vs CAR"
+    },
+    {
+      "slot": "WR",
+      "player": "Tetairoa McMillan",
+      "proj": 11.13,
+      "status": "pending",
+      "game": "Sun 4:25 @ MIN"
+    },
+    {
+      "slot": "WR",
+      "player": "George Pickens",
+      "proj": 11.24,
+      "status": "pending",
+      "game": "Mon 8:15 @ SEA"
+    },
+    {
+      "slot": "TE",
+      "player": "Harold Fannin Jr.",
+      "proj": 9.27,
+      "status": "pending",
+      "game": "Sun 1:00 vs CIN"
+    },
+    {
+      "slot": "W/R/T",
+      "player": "KC Concepcion Jr.",
+      "proj": 8.87,
+      "status": "pending",
+      "game": "Sun 1:00 vs CIN"
+    },
+    {
+      "slot": "K",
+      "player": "Harrison Butker",
+      "proj": 3.89,
+      "status": "pending",
+      "game": "Thu 8:15"
+    },
+    {
+      "slot": "DEF",
+      "player": "Packers",
+      "proj": 7.32,
+      "status": "pending",
+      "game": "Sun 1:00 @ NO"
+    },
+    {
+      "slot": "BN",
+      "player": "Breece Hall",
+      "proj": 0.0,
+      "status": "pending",
+      "game": "Bye",
+      "flag": "BYE"
+    },
+    {
+      "slot": "BN",
+      "player": "Dallas Goedert",
+      "proj": 8.14,
+      "status": "pending",
+      "game": "Sun 4:05 @ ARI",
+      "flag": "Q"
+    },
+    {
+      "slot": "BN",
+      "player": "Courtland Sutton",
+      "proj": 6.37,
+      "status": "pending",
+      "game": "Sun 4:05 vs MIA"
+    },
+    {
+      "slot": "BN",
+      "player": "Jakobi Meyers",
+      "proj": 7.64,
+      "status": "pending",
+      "game": "Sun 1:00 @ CHI"
+    },
+    {
+      "slot": "BN",
+      "player": "Kaelon Black",
+      "proj": 5.13,
+      "status": "pending",
+      "game": "Sun 1:00"
+    },
+    {
+      "slot": "BN",
+      "player": "Chiefs",
+      "proj": 5.28,
+      "status": "pending",
+      "game": "Thu 8:15"
+    },
+    {
+      "slot": "IR",
+      "player": "Lamar Jackson",
+      "proj": 0.0,
+      "status": "pending",
+      "game": "Bye",
+      "flag": "IR"
+    },
+    {
+      "slot": "IR",
+      "player": "Alec Pierce",
+      "proj": 0.0,
+      "status": "pending",
+      "game": "Bye",
+      "flag": "IR"
+    }
+  ],
+  "transactions": [],
+  "lineup_changes": [
+    {
+      "in": "Aaron Jones Sr.",
+      "out": "Breece Hall",
+      "slot": "RB",
+      "proj_delta": 9.0,
+      "why": "Hall bye."
+    },
+    {
+      "in": "Packers",
+      "out": "Chiefs",
+      "slot": "DEF",
+      "proj_delta": 2.04,
+      "why": "7.32 vs 5.28; both rostered units at 7.2 pts/gm on the season, so not a matchup-only stream (rule 11). Chiefs lock Thursday."
+    }
+  ],
+  "held": [],
+  "signals": [
+    "Shough Q (right shoulder, hurt wk 12 vs CIN; returned and threw a TD). No backup QB rostered; Spencer Rattler starts if he sits. Re-check after the Friday report (rule 12).",
+    "Butker 3.89 (Thu). FA kickers on waivers until Dec 2: Drew Stevens 8.90, Jason Myers 8.71. A claim needs a drop - Matt's call.",
+    "Goedert Q (bench)."
+  ]
+}

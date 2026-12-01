@@ -868,8 +868,21 @@ It has to happen before the Packers kick off at 8:00 pm Wednesday.
 - This led to rules 11 (players clause) and 12 in CLAUDE.md.
 
 
-## Week 13 — 2026-12-06
-*Not yet played. Byes: Lamar (QB), Hall (RB), Pierce (WR) — Shough covers QB.*
+## Week 13 — projected 94.88 vs 97.39 (vs Team 01, Chase Me, 8-3) · pending
+*Byes: Hall (NYJ), plus Lamar and Pierce, who are both on IR. Thursday locks: Butker and the Chiefs.*
+
+The lineup was set Monday 2026-11-30, during week 12's Monday night game.
+
+| # | Move | Δ proj | Why |
+|---|---|---:|---|
+| 1 | **Jones in, Hall benched** (RB) | +9.00 | Hall is on bye |
+| 2 | **Packers in, Chiefs benched** (DEF) | +2.04 | 7.32 vs 5.28. This isn't a matchup-only stream: both units score 7.2 a game on the season (rule 11) |
+
+Open questions:
+- **Shough (Q, right shoulder).** He returned in week 12 and threw a TD, but there's no backup QB on the roster. Re-check after the Friday report (rule 12).
+- **Butker projects 3.89.** Free-agent kickers Stevens (8.90) and Myers (8.71) are on waivers until Dec 2, and a claim needs a drop.
+
+Week 12 is pending until Monday night finishes. It's effectively a loss, 79.22 against 114.14 with only McMillan left (1%).
 
 ## Week 14 — 2026-12-13
 *Not yet played. Byes: Pickens (WR).* Last week before the playoffs.
