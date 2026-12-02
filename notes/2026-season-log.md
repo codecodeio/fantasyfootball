@@ -837,7 +837,7 @@ The opponent (4-6, 12th) is starting three bye-week players and one Out, which i
 Won **116.48–81.20**, so the record is now **6-5, 4th**: three wins in a row (since 3-5), and back in a playoff spot. Pickens scored 20.30, Hall 17.50 and McMillan 16.10. Goedert had 4.30 at TE.
 The flex held: Jones 10.80, against Meyers 10.50 and Sutton 0.00.
 
-## Week 12 — projected 102.60 vs 98.16 (vs Team 02, Philly Special Mhegan) · pending
+## Week 12 — **L** 83.72 to 133.64 (vs Team 02, Philly Special Mhegan)
 *Thanksgiving week, no byes. Early locks:*
 - *Wed 8:00 pm: Packers.*
 - *Thu 4:30: PHI @ DAL, with Pickens and Goedert.*
@@ -882,7 +882,22 @@ Open questions:
 - **Shough (Q, right shoulder).** He returned in week 12 and threw a TD, but there's no backup QB on the roster. Re-check after the Friday report (rule 12).
 - **Butker projects 3.89.** Free-agent kickers Stevens (8.90) and Myers (8.71) are on waivers until Dec 2, and a claim needs a drop.
 
-Week 12 is pending until Monday night finishes. It's effectively a loss, 79.22 against 114.14 with only McMillan left (1%).
+**Week 12 result:** lost **83.72–133.64**, so the record is now **6-6, 8th**, out of the top six.
+- Hall scored 2.30 while Jones scored 12.50 on the bench.
+- The opponent's Swift, Coker and Rodriguez each scored 21+.
+- Even the best legal lineup (about 94) loses by 40.
+- The Chiefs, kept over the Cowboys stream, scored 10.00.
+
+**Tuesday 12-01 update:**
+- **Shough is Out.** He has a separated throwing shoulder, about six weeks, possibly the season. No QB is rostered.
+- **Butker has been benched by KC** for Justin Tucker.
+- **Done:** Meyers (10.29) into the flex over Concepcion (8.29). Projected 76.17 vs 99.96.
+- **Pending Matt's OK** (drops are permission-gated):
+  1. Drop Lamar, who is done for the season, to free an IR slot.
+  2. Move Shough to IR.
+  3. Claim a QB with no drop: Cam Ward 17.29, Milton 17.25 or Mayfield 16.59.
+  4. Claim a kicker (Stevens 8.90 or Myers 8.71) and drop Butker.
+- Waivers clear Wednesday.
 
 ## Week 14 — 2026-12-13
 *Not yet played. Byes: Pickens (WR).* Last week before the playoffs.

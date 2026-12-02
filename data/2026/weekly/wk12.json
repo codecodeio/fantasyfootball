@@ -1,140 +1,175 @@
 {
   "season": 2026,
   "week": 12,
-  "captured_at": "2026-11-25T06:45:00-05:00",
-  "complete": false,
+  "captured_at": "2026-12-01T21:50:00-05:00",
+  "complete": true,
   "note": "Thanksgiving week. Lineup set Wed 2026-11-25 06:45. Early locks: Packers Wed 8:00 pm; Pickens + Goedert Thu 4:30 (PHI @ DAL); Butker + Chiefs Thu 8:20 (KC @ BUF); Sutton Fri 3:00. No byes. Opponent labels are the Yahoo team id; ours is 7.",
   "matchup": {
     "opponent": "Team 02",
     "opponent_name": "Philly Special Mhegan",
-    "my_score": 0.0,
-    "opp_score": 0.0,
-    "my_proj": 102.6,
-    "opp_proj": 98.16,
+    "my_score": 83.72,
+    "opp_score": 133.64,
+    "my_proj": 102.51,
+    "opp_proj": 95.43,
     "win_prob": null,
-    "proj_note": "Roster page after edits; before edits 100.76."
+    "proj_note": "Final. Record 6-6, 8th (out of the top 6). Mhegan 6-6, 5th.",
+    "result": "L"
   },
   "players": [
     {
       "slot": "QB",
       "player": "Tyler Shough",
-      "proj": 17.98,
-      "status": "pending",
-      "game": "Sun 1:00 @ CIN"
+      "proj": 16.88,
+      "status": "final",
+      "game": "Final L 9-19 @ CIN",
+      "actual": 14.22,
+      "stat": "238 pass yds, 1 TD, 1 INT, 17 rush yds"
     },
     {
       "slot": "RB",
       "player": "Christian McCaffrey",
-      "proj": 15.15,
-      "status": "pending",
-      "game": "Sun 4:25 vs SEA"
+      "proj": 14.93,
+      "status": "final",
+      "game": "Final W 20-17 vs SEA",
+      "actual": 16.6,
+      "stat": "55 rush yds, 5 rec, 26 yds, 1 rec TD"
     },
     {
       "slot": "RB",
       "player": "Breece Hall",
-      "proj": 12.35,
-      "status": "pending",
-      "game": "Sun 1:00 @ MIA"
+      "proj": 12.86,
+      "status": "final",
+      "game": "Final W 23-12 @ MIA",
+      "actual": 2.3,
+      "stat": "23 rush yds"
     },
     {
       "slot": "WR",
       "player": "Tetairoa McMillan",
-      "proj": 11.41,
-      "status": "pending",
-      "game": "Mon 8:15"
+      "proj": 11.79,
+      "status": "final",
+      "game": "Final W 38-20 @ TB",
+      "actual": 10.7,
+      "stat": "final"
     },
     {
       "slot": "WR",
       "player": "George Pickens",
-      "proj": 13.75,
-      "status": "pending",
-      "game": "Thu 4:30 vs PHI"
+      "proj": 13.85,
+      "status": "final",
+      "game": "Final L 38-39 vs PHI",
+      "actual": 9.2,
+      "stat": "3 rec, 42 yds"
     },
     {
       "slot": "TE",
       "player": "Harold Fannin Jr.",
-      "proj": 9.77,
-      "status": "pending",
-      "game": "Sun 8:20"
+      "proj": 10.16,
+      "status": "final",
+      "game": "Final L 13-16 vs LV",
+      "actual": 7.9,
+      "stat": "6 rec, 52 yds, -3 rush"
     },
     {
       "slot": "W/R/T",
       "player": "KC Concepcion Jr.",
-      "proj": 9.61,
-      "status": "pending",
-      "game": "Sun 8:20"
+      "proj": 10.03,
+      "status": "final",
+      "game": "Final L 13-16 vs LV",
+      "actual": 8.8,
+      "stat": "5 rec, 62 yds, 1 rush yd"
     },
     {
       "slot": "K",
       "player": "Harrison Butker",
-      "proj": 7.27,
-      "status": "pending",
-      "game": "Thu 8:20 @ BUF"
+      "proj": 6.68,
+      "status": "final",
+      "game": "Final L 10-13 @ BUF",
+      "actual": 4.0,
+      "stat": "1 FG 20-29, 1 PAT"
     },
     {
       "slot": "DEF",
       "player": "Chiefs",
-      "proj": 5.31,
-      "status": "pending",
-      "game": "Thu 8:20 @ BUF"
+      "proj": 5.33,
+      "status": "final",
+      "game": "Final L 10-13 @ BUF",
+      "actual": 10.0,
+      "stat": "2 sacks, 2 INT, 7-13 allowed"
     },
     {
       "slot": "BN",
       "player": "Dallas Goedert",
-      "proj": 8.67,
-      "status": "pending",
-      "game": "Thu 4:30 @ DAL"
+      "proj": 8.58,
+      "status": "final",
+      "game": "Final W 39-38 @ DAL",
+      "actual": 1.4,
+      "stat": "1 rec, 9 yds"
     },
     {
       "slot": "BN",
       "player": "Aaron Jones Sr.",
-      "proj": 8.87,
-      "status": "pending",
-      "game": "Sun 1:00 vs ATL"
+      "proj": 8.88,
+      "status": "final",
+      "game": "Final W 28-14 vs ATL",
+      "actual": 12.5,
+      "stat": "40 rush yds, 1 rush TD, 3 rec, 10 yds"
     },
     {
       "slot": "BN",
       "player": "Courtland Sutton",
-      "proj": 6.34,
-      "status": "pending",
-      "game": "Fri 3:00 @ PIT"
+      "proj": 5.98,
+      "status": "final",
+      "game": "Final L 5-27 @ PIT",
+      "actual": 0.9,
+      "stat": "1 rec, 4 yds"
     },
     {
       "slot": "BN",
       "player": "Jakobi Meyers",
-      "proj": 9.1,
-      "status": "pending",
-      "game": "Sun 1:00 vs TEN"
+      "proj": 11.48,
+      "status": "final",
+      "game": "Final W 37-20 vs TEN",
+      "actual": 9.0,
+      "stat": "6 rec, 60 yds"
     },
     {
       "slot": "BN",
       "player": "Kaelon Black",
-      "proj": 4.33,
-      "status": "pending",
-      "game": "Sun 4:25 vs SEA"
+      "proj": 4.38,
+      "status": "final",
+      "game": "Final W 20-17 vs SEA",
+      "actual": 0.6,
+      "stat": "6 rush yds"
     },
     {
       "slot": "BN",
       "player": "Packers",
-      "proj": 5.23,
-      "status": "pending",
-      "game": "Wed 8:00 pm"
+      "proj": 5.24,
+      "status": "final",
+      "game": "Final L 13-26 @ LAR",
+      "actual": 3.0,
+      "stat": "1 sack, 1 INT, 21-27 allowed"
     },
     {
       "slot": "IR",
       "player": "Lamar Jackson",
-      "proj": 0.0,
-      "status": "pending",
-      "game": "Sun 1:00 @ HOU",
-      "flag": "IR"
+      "proj": 0,
+      "status": "final",
+      "game": "Final L 23-26 @ HOU",
+      "flag": "IR",
+      "actual": 0,
+      "stat": "IR"
     },
     {
       "slot": "IR",
       "player": "Alec Pierce",
-      "proj": 0.0,
-      "status": "pending",
-      "game": "Sun 1:00",
-      "flag": "IR"
+      "proj": 0,
+      "status": "final",
+      "game": "Final L 30-34 vs NYG",
+      "flag": "IR",
+      "actual": 0,
+      "stat": "IR"
     }
   ],
   "transactions": [],
@@ -165,6 +200,7 @@
   ],
   "signals": [
     "Fannin + Concepcion both CLE SNF - correlated, but both are the top projections.",
-    "Season DEF check (Wed 06:40): Packers 72 pts/10 gms (7.2/gm, 14 INT), Chiefs 72/10 (7.2/gm, 16.3 PA/gm), Cowboys 37/11 (3.4/gm, 31st of 32, 28.4 PA/gm). The Cowboys' 7.63 week-12 projection rests on the matchup, not the unit; the stream case is weaker than the projection alone suggests."
+    "Season DEF check (Wed 06:40): Packers 72 pts/10 gms (7.2/gm, 14 INT), Chiefs 72/10 (7.2/gm, 16.3 PA/gm), Cowboys 37/11 (3.4/gm, 31st of 32, 28.4 PA/gm). The Cowboys' 7.63 week-12 projection rests on the matchup, not the unit; the stream case is weaker than the projection alone suggests.",
+    "Final: L 83.72-133.64. Hall 2.30 vs Jones 12.50 on the bench (-10.20). Opponent: Swift 25.70, Coker 25.20, Rodriguez 21.80, Fairbairn 18.00. Best legal lineup ~94.1: still a ~40-pt loss. Keeping Chiefs (10.00) over the Cowboys stream was right."
   ]
 }
