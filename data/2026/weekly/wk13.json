@@ -1,22 +1,29 @@
 {
   "season": 2026,
   "week": 13,
-  "captured_at": "2026-12-01T21:50:00-05:00",
+  "captured_at": "2026-12-02T12:00:00-05:00",
   "complete": false,
-  "note": "Lineup set Mon 2026-11-30 night (week 12 MNF in progress). Byes: Hall (NYJ), Lamar + Pierce (IR). Thursday: Butker + Chiefs (KC). Opponent labels are the Yahoo team id; ours is 7.",
+  "note": "Lineup set Mon 2026-11-30 night (week 12 MNF in progress). Byes: Hall (NYJ), Pierce (IR). Thursday: Chiefs (KC). Opponent labels are the Yahoo team id; ours is 7.",
   "matchup": {
     "opponent": "Team 01",
     "opponent_name": "Chase Me",
     "my_score": 0.0,
     "opp_score": 0.0,
-    "my_proj": 76.17,
-    "opp_proj": 99.96,
+    "my_proj": 102.68,
+    "opp_proj": 111.27,
     "win_prob": null,
-    "proj_note": "Tue 2026-12-01 21:50, after the flex swap. QB and K both project 0."
+    "proj_note": "Wed 2026-12-02 after adding Penix (QB) and Myers (K)."
   },
   "players": [
     {
       "slot": "QB",
+      "player": "Michael Penix Jr.",
+      "proj": 17.2,
+      "status": "pending",
+      "game": "Sun 1:00 vs DET"
+    },
+    {
+      "slot": "IR",
       "player": "Tyler Shough",
       "proj": 0.0,
       "status": "pending",
@@ -26,57 +33,58 @@
     {
       "slot": "RB",
       "player": "Christian McCaffrey",
-      "proj": 17.54,
+      "proj": 17.22,
       "status": "pending",
       "game": "Sun 1:00"
     },
     {
       "slot": "RB",
       "player": "Aaron Jones Sr.",
-      "proj": 9.28,
+      "proj": 9.88,
       "status": "pending",
       "game": "Sun 4:25 vs CAR"
     },
     {
       "slot": "WR",
       "player": "Tetairoa McMillan",
-      "proj": 11.65,
+      "proj": 11.62,
       "status": "pending",
       "game": "Sun 4:25 @ MIN"
     },
     {
       "slot": "WR",
       "player": "George Pickens",
-      "proj": 11.61,
+      "proj": 11.66,
       "status": "pending",
       "game": "Mon 8:15 @ SEA"
     },
     {
       "slot": "TE",
       "player": "Harold Fannin Jr.",
-      "proj": 8.4,
+      "proj": 8.35,
       "status": "pending",
-      "game": "Sun 1:00 vs CIN"
+      "game": "Sun 1:00 vs CIN",
+      "flag": "Q"
     },
     {
       "slot": "BN",
       "player": "KC Concepcion Jr.",
-      "proj": 8.29,
+      "proj": 8.33,
       "status": "pending",
-      "game": "Sun 1:00 vs CIN"
+      "game": "Sun 1:00 vs CIN",
+      "flag": "Q"
     },
     {
       "slot": "K",
-      "player": "Harrison Butker",
-      "proj": 0.0,
+      "player": "Jason Myers",
+      "proj": 8.68,
       "status": "pending",
-      "game": "Thu 8:15",
-      "flag": "benched"
+      "game": "Mon 8:15 vs DAL"
     },
     {
       "slot": "DEF",
       "player": "Packers",
-      "proj": 7.4,
+      "proj": 7.34,
       "status": "pending",
       "game": "Sun 1:00 @ NO"
     },
@@ -91,46 +99,39 @@
     {
       "slot": "BN",
       "player": "Dallas Goedert",
-      "proj": 2.04,
+      "proj": 0.0,
       "status": "pending",
       "game": "Sun 4:05 @ ARI",
-      "flag": "Q"
+      "flag": "D"
     },
     {
       "slot": "BN",
       "player": "Courtland Sutton",
-      "proj": 5.91,
+      "proj": 5.89,
       "status": "pending",
       "game": "Sun 4:05 vs MIA"
     },
     {
       "slot": "W/R/T",
       "player": "Jakobi Meyers",
-      "proj": 10.29,
+      "proj": 10.73,
       "status": "pending",
-      "game": "Sun 1:00 @ CHI"
+      "game": "Sun 1:00 @ CHI",
+      "flag": "Q"
     },
     {
       "slot": "BN",
       "player": "Kaelon Black",
-      "proj": 5.27,
+      "proj": 4.94,
       "status": "pending",
       "game": "Sun 1:00"
     },
     {
       "slot": "BN",
       "player": "Chiefs",
-      "proj": 5.73,
+      "proj": 5.65,
       "status": "pending",
       "game": "Thu 8:15"
-    },
-    {
-      "slot": "IR",
-      "player": "Lamar Jackson",
-      "proj": 0.0,
-      "status": "pending",
-      "game": "Bye",
-      "flag": "IR"
     },
     {
       "slot": "IR",
@@ -141,7 +142,28 @@
       "flag": "IR"
     }
   ],
-  "transactions": [],
+  "transactions": [
+    {
+      "date": "2026-12-02",
+      "type": "drop",
+      "player": "Lamar Jackson",
+      "why": "Season over (IR); frees an IR slot for Shough."
+    },
+    {
+      "date": "2026-12-02",
+      "type": "add",
+      "player": "Michael Penix Jr.",
+      "drop": null,
+      "why": "Shough out ~6 wks; top FA QB proj 17.20 (Milton 16.91, Ward 16.79). Waivers had cleared, so FA add."
+    },
+    {
+      "date": "2026-12-02",
+      "type": "add",
+      "player": "Jason Myers",
+      "drop": "Harrison Butker",
+      "why": "Butker benched by KC for Tucker; Myers top FA K proj 8.68 (Stevens 8.48)."
+    }
+  ],
   "lineup_changes": [
     {
       "in": "Aaron Jones Sr.",
@@ -163,12 +185,34 @@
       "slot": "W/R/T",
       "proj_delta": 2.0,
       "why": "10.29 vs 8.29 (rule 9)."
+    },
+    {
+      "in": "Tyler Shough",
+      "out": null,
+      "slot": "IR",
+      "proj_delta": 0.0,
+      "why": "Out ~6 weeks; IR opens a roster spot."
+    },
+    {
+      "in": "Michael Penix Jr.",
+      "out": null,
+      "slot": "QB",
+      "proj_delta": 17.2,
+      "why": "QB slot was empty."
+    },
+    {
+      "in": "Jason Myers",
+      "out": "Harrison Butker",
+      "slot": "K",
+      "proj_delta": 8.68,
+      "why": "Butker benched by KC."
     }
   ],
   "held": [],
   "signals": [
     "Shough OUT: separated right shoulder (AC joint), ~6 weeks, possibly the season (Schefter/ESPN). No QB on the roster. All FA QBs on waivers until Dec 2: Cam Ward 17.29, Joe Milton 17.25, Baker Mayfield 16.59.",
     "Butker benched by KC for Justin Tucker (Thu @ LAR): 65.2% FG. FA kickers on waivers: Drew Stevens 8.90, Jason Myers 8.71 (Mon).",
-    "Plan pending Matt's OK (drops are permission-gated): drop Lamar (season over, IR) -> Shough to IR -> claim QB with no drop; claim K, drop Butker."
+    "Done Wed 12-02 with Matt's OK: dropped Lamar, Shough to IR, added Penix (QB), added Myers / dropped Butker (K). Waivers had cleared, so all were instant FA adds. Proj 102.68 vs 111.27.",
+    "Fannin, Meyers, Concepcion newly Q; Goedert D. Re-check after Friday report (rule 12); Sutton 5.89 is the healthy flex fallback."
   ]
 }

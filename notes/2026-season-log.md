@@ -868,7 +868,7 @@ It has to happen before the Packers kick off at 8:00 pm Wednesday.
 - This led to rules 11 (players clause) and 12 in CLAUDE.md.
 
 
-## Week 13 — projected 94.88 vs 97.39 (vs Team 01, Chase Me, 8-3) · pending
+## Week 13 — projected 102.68 vs 111.27 (vs Team 01, Chase Me, 8-3) · pending
 *Byes: Hall (NYJ), plus Lamar and Pierce, who are both on IR. Thursday locks: Butker and the Chiefs.*
 
 The lineup was set Monday 2026-11-30, during week 12's Monday night game.
@@ -898,6 +898,15 @@ Open questions:
   3. Claim a QB with no drop: Cam Ward 17.29, Milton 17.25 or Mayfield 16.59.
   4. Claim a kicker (Stevens 8.90 or Myers 8.71) and drop Butker.
 - Waivers clear Wednesday.
+
+**Wednesday 12-02 update (Matt approved):** waivers had cleared with no claims, so every move was an instant free-agent add.
+1. Dropped **Lamar** (IR, season over). Yahoo refused an add-with-IR-drop as over the roster max, so the drop went first.
+2. Moved **Shough to IR**.
+3. Added **Michael Penix Jr.** (vs DET, 17.20) at QB. He had overtaken Milton (16.91) and Ward (16.79) since Monday.
+4. Added **Jason Myers** (Mon vs DAL, 8.68) at K and dropped **Butker**.
+
+Projected **102.68 vs 111.27**, up from 76.17.
+- ⚠️ Fannin, Meyers and Concepcion are newly **Q**, and Goedert is **D**. Re-check after the Friday report (rule 12). Sutton (5.89) is the healthy flex fallback.
 
 ## Week 14 — 2026-12-13
 *Not yet played. Byes: Pickens (WR).* Last week before the playoffs.
