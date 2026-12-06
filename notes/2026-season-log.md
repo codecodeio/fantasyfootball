@@ -868,7 +868,7 @@ It has to happen before the Packers kick off at 8:00 pm Wednesday.
 - This led to rules 11 (players clause) and 12 in CLAUDE.md.
 
 
-## Week 13 — projected 102.68 vs 111.27 (vs Team 01, Chase Me, 8-3) · pending
+## Week 13 — projected 103.16 vs 105.55 (vs Team 01, Chase Me, 8-3) · pending
 *Byes: Hall (NYJ), plus Lamar and Pierce, who are both on IR. Thursday locks: Butker and the Chiefs.*
 
 The lineup was set Monday 2026-11-30, during week 12's Monday night game.
@@ -907,6 +907,14 @@ Open questions:
 
 Projected **102.68 vs 111.27**, up from 76.17.
 - ⚠️ Fannin, Meyers and Concepcion are newly **Q**, and Goedert is **D**. Re-check after the Friday report (rule 12). Sutton (5.89) is the healthy flex fallback.
+
+**Saturday 12-05 update (Matt approved):**
+- **Penix is Q (back).** He missed Friday's practice, had an MRI, and his projection fell to 11.86.
+- **Added Joe Milton** (PHI, @ ARI 4:05, 16.66), dropped Penix and started Milton.
+  - Milton projects higher even if Penix plays (rule 12), and the lineup is safe without a Sunday swap (rule 10).
+  - Milton also covers the favorite-team rule now that Goedert is **Out**.
+- Fannin, Meyers and Concepcion came off the report, so the flex is unchanged.
+- Projected **103.16 vs 105.55**. Chase Me already has 4.80 from Thursday.
 
 ## Week 14 — 2026-12-13
 *Not yet played. Byes: Pickens (WR).* Last week before the playoffs.

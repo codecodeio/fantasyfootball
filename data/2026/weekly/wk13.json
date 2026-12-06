@@ -1,26 +1,26 @@
 {
   "season": 2026,
   "week": 13,
-  "captured_at": "2026-12-02T12:00:00-05:00",
+  "captured_at": "2026-12-05T12:00:00-05:00",
   "complete": false,
   "note": "Lineup set Mon 2026-11-30 night (week 12 MNF in progress). Byes: Hall (NYJ), Pierce (IR). Thursday: Chiefs (KC). Opponent labels are the Yahoo team id; ours is 7.",
   "matchup": {
     "opponent": "Team 01",
     "opponent_name": "Chase Me",
     "my_score": 0.0,
-    "opp_score": 0.0,
-    "my_proj": 102.68,
-    "opp_proj": 111.27,
+    "opp_score": 4.8,
+    "my_proj": 103.16,
+    "opp_proj": 105.55,
     "win_prob": null,
-    "proj_note": "Wed 2026-12-02 after adding Penix (QB) and Myers (K)."
+    "proj_note": "Sat 2026-12-05 after Milton for Penix (Q, back MRI). Opponent has 4.80 from Thursday."
   },
   "players": [
     {
       "slot": "QB",
-      "player": "Michael Penix Jr.",
-      "proj": 17.2,
+      "player": "Joe Milton",
+      "proj": 16.66,
       "status": "pending",
-      "game": "Sun 1:00 vs DET"
+      "game": "Sun 4:05 @ ARI"
     },
     {
       "slot": "IR",
@@ -33,58 +33,56 @@
     {
       "slot": "RB",
       "player": "Christian McCaffrey",
-      "proj": 17.22,
+      "proj": 18.59,
       "status": "pending",
       "game": "Sun 1:00"
     },
     {
       "slot": "RB",
       "player": "Aaron Jones Sr.",
-      "proj": 9.88,
+      "proj": 9.68,
       "status": "pending",
       "game": "Sun 4:25 vs CAR"
     },
     {
       "slot": "WR",
       "player": "Tetairoa McMillan",
-      "proj": 11.62,
+      "proj": 11.71,
       "status": "pending",
       "game": "Sun 4:25 @ MIN"
     },
     {
       "slot": "WR",
       "player": "George Pickens",
-      "proj": 11.66,
+      "proj": 11.78,
       "status": "pending",
       "game": "Mon 8:15 @ SEA"
     },
     {
       "slot": "TE",
       "player": "Harold Fannin Jr.",
-      "proj": 8.35,
+      "proj": 8.06,
       "status": "pending",
-      "game": "Sun 1:00 vs CIN",
-      "flag": "Q"
+      "game": "Sun 1:00 vs CIN"
     },
     {
       "slot": "BN",
       "player": "KC Concepcion Jr.",
-      "proj": 8.33,
+      "proj": 8.23,
       "status": "pending",
-      "game": "Sun 1:00 vs CIN",
-      "flag": "Q"
+      "game": "Sun 1:00 vs CIN"
     },
     {
       "slot": "K",
       "player": "Jason Myers",
-      "proj": 8.68,
+      "proj": 8.73,
       "status": "pending",
       "game": "Mon 8:15 vs DAL"
     },
     {
       "slot": "DEF",
       "player": "Packers",
-      "proj": 7.34,
+      "proj": 7.32,
       "status": "pending",
       "game": "Sun 1:00 @ NO"
     },
@@ -102,27 +100,26 @@
       "proj": 0.0,
       "status": "pending",
       "game": "Sun 4:05 @ ARI",
-      "flag": "D"
+      "flag": "O"
     },
     {
       "slot": "BN",
       "player": "Courtland Sutton",
-      "proj": 5.89,
+      "proj": 6.01,
       "status": "pending",
       "game": "Sun 4:05 vs MIA"
     },
     {
       "slot": "W/R/T",
       "player": "Jakobi Meyers",
-      "proj": 10.73,
+      "proj": 10.63,
       "status": "pending",
-      "game": "Sun 1:00 @ CHI",
-      "flag": "Q"
+      "game": "Sun 1:00 @ CHI"
     },
     {
       "slot": "BN",
       "player": "Kaelon Black",
-      "proj": 4.94,
+      "proj": 5.56,
       "status": "pending",
       "game": "Sun 1:00"
     },
@@ -162,6 +159,13 @@
       "player": "Jason Myers",
       "drop": "Harrison Butker",
       "why": "Butker benched by KC for Tucker; Myers top FA K proj 8.68 (Stevens 8.48)."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "add",
+      "player": "Joe Milton",
+      "drop": "Michael Penix Jr.",
+      "why": "Penix Q (back, missed Fri practice, MRI) and down to 11.86; Milton healthy 16.66 (rules 10, 12). Milton is PHI, covering the favorite-team rule with Goedert Out."
     }
   ],
   "lineup_changes": [
@@ -206,6 +210,13 @@
       "slot": "K",
       "proj_delta": 8.68,
       "why": "Butker benched by KC."
+    },
+    {
+      "in": "Joe Milton",
+      "out": "Michael Penix Jr.",
+      "slot": "QB",
+      "proj_delta": 4.8,
+      "why": "Higher projection and safe without a Sunday swap."
     }
   ],
   "held": [],
@@ -213,6 +224,7 @@
     "Shough OUT: separated right shoulder (AC joint), ~6 weeks, possibly the season (Schefter/ESPN). No QB on the roster. All FA QBs on waivers until Dec 2: Cam Ward 17.29, Joe Milton 17.25, Baker Mayfield 16.59.",
     "Butker benched by KC for Justin Tucker (Thu @ LAR): 65.2% FG. FA kickers on waivers: Drew Stevens 8.90, Jason Myers 8.71 (Mon).",
     "Done Wed 12-02 with Matt's OK: dropped Lamar, Shough to IR, added Penix (QB), added Myers / dropped Butker (K). Waivers had cleared, so all were instant FA adds. Proj 102.68 vs 111.27.",
-    "Fannin, Meyers, Concepcion newly Q; Goedert D. Re-check after Friday report (rule 12); Sutton 5.89 is the healthy flex fallback."
+    "Fannin, Meyers, Concepcion newly Q; Goedert D. Re-check after Friday report (rule 12); Sutton 5.89 is the healthy flex fallback.",
+    "Sat 12-05: Fannin, Meyers, Concepcion cleared (no designation). Goedert Out. Penix Q -> replaced by Milton. Proj 103.16 vs 105.55."
   ]
 }
