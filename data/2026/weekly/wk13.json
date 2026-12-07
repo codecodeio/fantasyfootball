@@ -1,26 +1,27 @@
 {
   "season": 2026,
   "week": 13,
-  "captured_at": "2026-12-05T12:00:00-05:00",
+  "captured_at": "2026-12-07T18:00:00-05:00",
   "complete": false,
   "note": "Lineup set Mon 2026-11-30 night (week 12 MNF in progress). Byes: Hall (NYJ), Pierce (IR). Thursday: Chiefs (KC). Opponent labels are the Yahoo team id; ours is 7.",
   "matchup": {
     "opponent": "Team 01",
     "opponent_name": "Chase Me",
-    "my_score": 0.0,
-    "opp_score": 4.8,
+    "my_score": 102.2,
+    "opp_score": 92.96,
     "my_proj": 103.16,
     "opp_proj": 105.55,
-    "win_prob": null,
-    "proj_note": "Sat 2026-12-05 after Milton for Penix (Q, back MRI). Opponent has 4.80 from Thursday."
+    "win_prob": 0.84,
+    "proj_note": "Mon 2026-12-07 before MNF: live proj 122.81 vs 105.87. Left: Pickens + Myers vs Javonte Williams (all DAL @ SEA)."
   },
   "players": [
     {
       "slot": "QB",
       "player": "Joe Milton",
       "proj": 16.66,
-      "status": "pending",
-      "game": "Sun 4:05 @ ARI"
+      "status": "final",
+      "game": "Sun 4:05 @ ARI",
+      "actual": 11.8
     },
     {
       "slot": "IR",
@@ -34,22 +35,25 @@
       "slot": "RB",
       "player": "Christian McCaffrey",
       "proj": 18.59,
-      "status": "pending",
-      "game": "Sun 1:00"
+      "status": "final",
+      "game": "Sun 1:00",
+      "actual": 22.3
     },
     {
       "slot": "RB",
       "player": "Aaron Jones Sr.",
       "proj": 9.68,
-      "status": "pending",
-      "game": "Sun 4:25 vs CAR"
+      "status": "final",
+      "game": "Sun 4:25 vs CAR",
+      "actual": 15.8
     },
     {
       "slot": "WR",
       "player": "Tetairoa McMillan",
       "proj": 11.71,
-      "status": "pending",
-      "game": "Sun 4:25 @ MIN"
+      "status": "final",
+      "game": "Sun 4:25 @ MIN",
+      "actual": 19.9
     },
     {
       "slot": "WR",
@@ -62,8 +66,9 @@
       "slot": "TE",
       "player": "Harold Fannin Jr.",
       "proj": 8.06,
-      "status": "pending",
-      "game": "Sun 1:00 vs CIN"
+      "status": "final",
+      "game": "Sun 1:00 vs CIN",
+      "actual": 8.6
     },
     {
       "slot": "BN",
@@ -83,8 +88,9 @@
       "slot": "DEF",
       "player": "Packers",
       "proj": 7.32,
-      "status": "pending",
-      "game": "Sun 1:00 @ NO"
+      "status": "final",
+      "game": "Sun 1:00 @ NO",
+      "actual": 11.0
     },
     {
       "slot": "BN",
@@ -113,8 +119,9 @@
       "slot": "W/R/T",
       "player": "Jakobi Meyers",
       "proj": 10.63,
-      "status": "pending",
-      "game": "Sun 1:00 @ CHI"
+      "status": "final",
+      "game": "Sun 1:00 @ CHI",
+      "actual": 12.8
     },
     {
       "slot": "BN",
