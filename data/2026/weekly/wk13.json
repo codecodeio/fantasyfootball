@@ -1,18 +1,19 @@
 {
   "season": 2026,
   "week": 13,
-  "captured_at": "2026-12-07T18:00:00-05:00",
-  "complete": false,
+  "captured_at": "2026-12-08T09:00:00-05:00",
+  "complete": true,
   "note": "Lineup set Mon 2026-11-30 night (week 12 MNF in progress). Byes: Hall (NYJ), Pierce (IR). Thursday: Chiefs (KC). Opponent labels are the Yahoo team id; ours is 7.",
   "matchup": {
     "opponent": "Team 01",
     "opponent_name": "Chase Me",
-    "my_score": 102.2,
-    "opp_score": 92.96,
+    "my_score": 119.0,
+    "opp_score": 99.06,
     "my_proj": 103.16,
     "opp_proj": 105.55,
-    "win_prob": 0.84,
-    "proj_note": "Mon 2026-12-07 before MNF: live proj 122.81 vs 105.87. Left: Pickens + Myers vs Javonte Williams (all DAL @ SEA)."
+    "win_prob": 1.0,
+    "proj_note": "Final. Orig proj 103.07 vs 113.44. Record 7-6, 4th.",
+    "result": "W"
   },
   "players": [
     {
@@ -27,9 +28,10 @@
       "slot": "IR",
       "player": "Tyler Shough",
       "proj": 0.0,
-      "status": "pending",
+      "status": "final",
       "game": "Sun 1:00 vs GB",
-      "flag": "O"
+      "flag": "O",
+      "actual": 0.0
     },
     {
       "slot": "RB",
@@ -59,8 +61,9 @@
       "slot": "WR",
       "player": "George Pickens",
       "proj": 11.78,
-      "status": "pending",
-      "game": "Mon 8:15 @ SEA"
+      "status": "final",
+      "game": "Mon 8:15 @ SEA",
+      "actual": 3.8
     },
     {
       "slot": "TE",
@@ -74,15 +77,17 @@
       "slot": "BN",
       "player": "KC Concepcion Jr.",
       "proj": 8.23,
-      "status": "pending",
-      "game": "Sun 1:00 vs CIN"
+      "status": "final",
+      "game": "Sun 1:00 vs CIN",
+      "actual": 15.9
     },
     {
       "slot": "K",
       "player": "Jason Myers",
       "proj": 8.73,
-      "status": "pending",
-      "game": "Mon 8:15 vs DAL"
+      "status": "final",
+      "game": "Mon 8:15 vs DAL",
+      "actual": 13.0
     },
     {
       "slot": "DEF",
@@ -96,24 +101,27 @@
       "slot": "BN",
       "player": "Breece Hall",
       "proj": 0.0,
-      "status": "pending",
+      "status": "final",
       "game": "Bye",
-      "flag": "BYE"
+      "flag": "BYE",
+      "actual": 0.0
     },
     {
       "slot": "BN",
       "player": "Dallas Goedert",
       "proj": 0.0,
-      "status": "pending",
+      "status": "final",
       "game": "Sun 4:05 @ ARI",
-      "flag": "O"
+      "flag": "O",
+      "actual": 0.0
     },
     {
       "slot": "BN",
       "player": "Courtland Sutton",
       "proj": 6.01,
-      "status": "pending",
-      "game": "Sun 4:05 vs MIA"
+      "status": "final",
+      "game": "Sun 4:05 vs MIA",
+      "actual": 0.0
     },
     {
       "slot": "W/R/T",
@@ -127,23 +135,26 @@
       "slot": "BN",
       "player": "Kaelon Black",
       "proj": 5.56,
-      "status": "pending",
-      "game": "Sun 1:00"
+      "status": "final",
+      "game": "Sun 1:00",
+      "actual": 3.6
     },
     {
       "slot": "BN",
       "player": "Chiefs",
       "proj": 5.65,
-      "status": "pending",
-      "game": "Thu 8:15"
+      "status": "final",
+      "game": "Thu 8:15",
+      "actual": 7.0
     },
     {
       "slot": "IR",
       "player": "Alec Pierce",
       "proj": 0.0,
-      "status": "pending",
+      "status": "final",
       "game": "Bye",
-      "flag": "IR"
+      "flag": "IR",
+      "actual": 0.0
     }
   ],
   "transactions": [
@@ -232,6 +243,7 @@
     "Butker benched by KC for Justin Tucker (Thu @ LAR): 65.2% FG. FA kickers on waivers: Drew Stevens 8.90, Jason Myers 8.71 (Mon).",
     "Done Wed 12-02 with Matt's OK: dropped Lamar, Shough to IR, added Penix (QB), added Myers / dropped Butker (K). Waivers had cleared, so all were instant FA adds. Proj 102.68 vs 111.27.",
     "Fannin, Meyers, Concepcion newly Q; Goedert D. Re-check after Friday report (rule 12); Sutton 5.89 is the healthy flex fallback.",
-    "Sat 12-05: Fannin, Meyers, Concepcion cleared (no designation). Goedert Out. Penix Q -> replaced by Milton. Proj 103.16 vs 105.55."
+    "Sat 12-05: Fannin, Meyers, Concepcion cleared (no designation). Goedert Out. Penix Q -> replaced by Milton. Proj 103.16 vs 105.55.",
+    "Final: W 119.00-99.06. Optimal 131.10 (Concepcion 15.90 on bench vs Pickens 3.80 at WR; projections 7.72 vs 11.90, so no rule broken). Efficiency 90.8%."
   ]
 }

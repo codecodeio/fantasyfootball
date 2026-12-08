@@ -868,7 +868,7 @@ It has to happen before the Packers kick off at 8:00 pm Wednesday.
 - This led to rules 11 (players clause) and 12 in CLAUDE.md.
 
 
-## Week 13 — projected 103.16 vs 105.55 (vs Team 01, Chase Me, 8-3) · pending
+## Week 13 — **W** 119.00 to 99.06 (vs Team 01, Chase Me, 8-3)
 *Byes: Hall (NYJ), plus Lamar and Pierce, who are both on IR. Thursday locks: Butker and the Chiefs.*
 
 The lineup was set Monday 2026-11-30, during week 12's Monday night game.
@@ -916,8 +916,23 @@ Projected **102.68 vs 111.27**, up from 76.17.
 - Fannin, Meyers and Concepcion came off the report, so the flex is unchanged.
 - Projected **103.16 vs 105.55**. Chase Me already has 4.80 from Thursday.
 
-## Week 14 — 2026-12-13
-*Not yet played. Byes: Pickens (WR).* Last week before the playoffs.
+**Result: won 119.00–99.06, now 7-6 and 4th.**
+- Monday night: Myers scored 13.00, Pickens 3.80 and Javonte Williams 6.10.
+- The Wednesday moves paid off. Myers (13.00) replaced Butker, who was benched, and Milton (11.80) replaced Penix, who was Q.
+- The Packers DEF scored 11.00. The Chiefs had 7.00 on the bench.
+- Optimal lineup: 131.10, a 90.8% efficiency. Concepcion scored 15.90 on the bench while Pickens scored 3.80 at WR. Their projections were 7.72 and 11.90, so following the projection was correct; this was variance, not an error.
+
+## Week 14 — projected 98.51 vs 103.20 (vs Team 04, Tinobabino, 7-6) · pending
+*Byes: Pickens (WR). This is the last regular-season week, and the top 6 make the playoffs. Thursday: Jones (MIN @ NE).*
+
+| # | Move | Δ proj | Why |
+|---|---|---:|---|
+| 1 | **Concepcion in, Pickens benched** (WR) | +9.10 | Pickens is on bye |
+| 2 | **Hall in, Meyers benched** (W/R/T) | +2.52 | 11.38 vs 8.86 (rule 9) |
+
+- Kept the Packers (5.86) over the Chiefs (5.67). It's near-tied, and there are no streams.
+- Free-agent check: nobody beats a starter. The best W/R/T is Boston at 8.18 and the best TE is Higbee at 6.45.
+- **Standings after week 13:** Chase Me is 9-4. Six teams are 7-6, ranked here by points for: Tinobabino 1554.1, Mak and Jack 1439.8, **us 1317.8**, Philly Special 1306.7, Error 404 1291.0, Deanie Beenies 1274.4. A win gets us to 8-6.
 
 ## Week 15 — 2026-12-20 · 🏆 Playoffs round 1
 *Not yet played. Top 6 teams qualify.*

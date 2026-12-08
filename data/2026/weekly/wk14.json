@@ -1,0 +1,170 @@
+{
+  "season": 2026,
+  "week": 14,
+  "captured_at": "2026-12-08T09:00:00-05:00",
+  "complete": false,
+  "note": "Lineup set Tue 2026-12-08. Byes: Pickens (DAL). Last regular-season week; top 6 make the playoffs. Thursday: Jones (MIN @ NE). Opponent labels are the Yahoo team id; ours is 7.",
+  "matchup": {
+    "opponent": "Team 04",
+    "opponent_name": "Tinobabino",
+    "my_score": 0.0,
+    "opp_score": 0.0,
+    "my_proj": 98.51,
+    "opp_proj": 103.2,
+    "win_prob": null,
+    "proj_note": "Tue 2026-12-08 after lineup moves (was 86.89). Tinobabino 7-6, 2nd."
+  },
+  "players": [
+    {
+      "slot": "QB",
+      "player": "Joe Milton",
+      "proj": 16.85,
+      "status": "pending",
+      "game": "Sun 1:00 vs IND"
+    },
+    {
+      "slot": "RB",
+      "player": "Christian McCaffrey",
+      "proj": 16.81,
+      "status": "pending",
+      "game": "Sun 4:25 vs LAR"
+    },
+    {
+      "slot": "RB",
+      "player": "Aaron Jones Sr.",
+      "proj": 9.05,
+      "status": "pending",
+      "game": "Thu 8:15 @ NE"
+    },
+    {
+      "slot": "WR",
+      "player": "Tetairoa McMillan",
+      "proj": 12.67,
+      "status": "pending",
+      "game": "Sun 1:00 vs NO"
+    },
+    {
+      "slot": "WR",
+      "player": "KC Concepcion Jr.",
+      "proj": 9.1,
+      "status": "pending",
+      "game": "Sun 1:00 vs ATL"
+    },
+    {
+      "slot": "TE",
+      "player": "Harold Fannin Jr.",
+      "proj": 8.29,
+      "status": "pending",
+      "game": "Sun 1:00 vs ATL"
+    },
+    {
+      "slot": "W/R/T",
+      "player": "Breece Hall",
+      "proj": 11.38,
+      "status": "pending",
+      "game": "Sun 1:00 vs DEN"
+    },
+    {
+      "slot": "K",
+      "player": "Jason Myers",
+      "proj": 8.5,
+      "status": "pending",
+      "game": "Sun 4:25 vs NYG"
+    },
+    {
+      "slot": "DEF",
+      "player": "Packers",
+      "proj": 5.86,
+      "status": "pending",
+      "game": "Sun 8:20 vs BUF"
+    },
+    {
+      "slot": "BN",
+      "player": "Jakobi Meyers",
+      "proj": 8.86,
+      "status": "pending",
+      "game": "Mon 8:15 vs PIT"
+    },
+    {
+      "slot": "BN",
+      "player": "George Pickens",
+      "proj": 0.0,
+      "status": "pending",
+      "game": "Bye",
+      "flag": "BYE"
+    },
+    {
+      "slot": "BN",
+      "player": "Dallas Goedert",
+      "proj": 3.44,
+      "status": "pending",
+      "game": "Sun 1:00 vs IND",
+      "flag": "Q"
+    },
+    {
+      "slot": "BN",
+      "player": "Courtland Sutton",
+      "proj": 5.34,
+      "status": "pending",
+      "game": "Sun 1:00 @ NYJ"
+    },
+    {
+      "slot": "BN",
+      "player": "Kaelon Black",
+      "proj": 4.18,
+      "status": "pending",
+      "game": "Sun 4:25 vs LAR"
+    },
+    {
+      "slot": "BN",
+      "player": "Chiefs",
+      "proj": 5.67,
+      "status": "pending",
+      "game": "Sun 1:00 @ CIN"
+    },
+    {
+      "slot": "IR",
+      "player": "Tyler Shough",
+      "proj": 0.0,
+      "status": "pending",
+      "game": "Sun 1:00 @ CAR",
+      "flag": "O"
+    },
+    {
+      "slot": "IR",
+      "player": "Alec Pierce",
+      "proj": 0.0,
+      "status": "pending",
+      "game": "Sun 1:00 @ PHI",
+      "flag": "IR"
+    }
+  ],
+  "transactions": [],
+  "lineup_changes": [
+    {
+      "in": "KC Concepcion Jr.",
+      "out": "George Pickens",
+      "slot": "WR",
+      "proj_delta": 9.1,
+      "why": "Pickens bye."
+    },
+    {
+      "in": "Breece Hall",
+      "out": "Jakobi Meyers",
+      "slot": "W/R/T",
+      "proj_delta": 2.52,
+      "why": "11.38 vs 8.86 (rule 9)."
+    }
+  ],
+  "held": [
+    {
+      "player": "Packers",
+      "over": "Chiefs",
+      "why": "5.86 vs 5.67; keep rostered DEF, no stream (Matt 2026-11-25)."
+    }
+  ],
+  "signals": [
+    "FA check: best W/R/T Denzel Boston 8.18, best TE Higbee 6.45; none beats a starter.",
+    "Week 13 standings: 9-4 Chase Me; 7-6 Tinobabino (PF 1554.1), Mak and Jack (1439.8), us (1317.8), Philly Special (1306.7), Error 404 (1291.0), Deanie Beenies (1274.4). Win -> 8-6."
+  ]
+}
