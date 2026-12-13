@@ -1,18 +1,18 @@
 {
   "season": 2026,
   "week": 14,
-  "captured_at": "2026-12-08T09:00:00-05:00",
+  "captured_at": "2026-12-13T13:20:00-05:00",
   "complete": false,
   "note": "Lineup set Tue 2026-12-08. Byes: Pickens (DAL). Last regular-season week; top 6 make the playoffs. Thursday: Jones (MIN @ NE). Opponent labels are the Yahoo team id; ours is 7.",
   "matchup": {
     "opponent": "Team 04",
     "opponent_name": "Tinobabino",
-    "my_score": 0.0,
-    "opp_score": 0.0,
+    "my_score": 17.28,
+    "opp_score": 4.0,
     "my_proj": 98.51,
     "opp_proj": 103.2,
-    "win_prob": null,
-    "proj_note": "Tue 2026-12-08 after lineup moves (was 86.89). Tinobabino 7-6, 2nd."
+    "win_prob": 0.59,
+    "proj_note": "Sun 2026-12-13 1st qtr of 1:00 games: live proj 100.92 vs 90.36 (orig 98.48 vs 99.44). No changes needed; CMC, Myers, Packers healthy."
   },
   "players": [
     {
@@ -33,8 +33,9 @@
       "slot": "RB",
       "player": "Aaron Jones Sr.",
       "proj": 9.05,
-      "status": "pending",
-      "game": "Thu 8:15 @ NE"
+      "status": "final",
+      "game": "Thu 8:15 @ NE",
+      "actual": 8.2
     },
     {
       "slot": "WR",
@@ -99,7 +100,7 @@
       "proj": 3.44,
       "status": "pending",
       "game": "Sun 1:00 vs IND",
-      "flag": "Q"
+      "flag": "O"
     },
     {
       "slot": "BN",
