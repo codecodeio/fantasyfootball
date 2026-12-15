@@ -953,7 +953,7 @@ Projected **102.68 vs 111.27**, up from 76.17.
   - Geno Smith 18.74
   - Anthony Richardson 18.23
   - Cam Ward 18.04
-- A claim needs a drop. Goedert (Doubtful) is the candidate. This is pending Matt's OK.
+- ✅ **Claim placed Tue 12-15 (Matt approved):** Geno Smith, dropping Goedert. It clears Wed 12-16. If it succeeds, start Geno over Milton, who stays as the backup QB and the PHI player.
 - Held:
   - Packers 8.46 over Chiefs 7.93.
   - Myers 8.56 over free-agent Tucker 8.76, which is near-tied.

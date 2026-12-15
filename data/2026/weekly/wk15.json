@@ -138,7 +138,16 @@
       "flag": "IR"
     }
   ],
-  "transactions": [],
+  "transactions": [
+    {
+      "date": "2026-12-15",
+      "type": "waiver_claim",
+      "player": "Geno Smith",
+      "drop": "Dallas Goedert",
+      "status": "pending",
+      "why": "Milton proj 11.97 (Sat vs SEA); Geno 18.74. Goedert Doubtful, 4.82. Clears Wed 2026-12-16."
+    }
+  ],
   "lineup_changes": [
     {
       "in": "George Pickens",
@@ -161,7 +170,7 @@
     }
   ],
   "signals": [
-    "FA QBs on waivers until Dec 16: Geno Smith 18.74, Anthony Richardson 18.23, Cam Ward 18.04 vs Milton 11.97. Claim pending Matt's OK (needs a drop; Goedert D is the candidate).",
+    "Waiver claim placed Tue 12-15 with Matt's OK: add Geno Smith (18.74), drop Goedert (D). Clears Wed 12-16; if it succeeds, start Geno over Milton (11.97). Milton stays as backup QB and PHI player.",
     "FA W/R/T best Pat Bryant 9.47; none beats a starter."
   ]
 }
