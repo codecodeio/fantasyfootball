@@ -1,0 +1,167 @@
+{
+  "season": 2026,
+  "week": 15,
+  "captured_at": "2026-12-15T09:30:00-05:00",
+  "complete": false,
+  "note": "Playoffs round 1 (4 vs 5). Lineup set Tue 2026-12-15. No byes. Thursday: McCaffrey, Black (SF @ LAC). Saturday: Milton, Goedert (PHI vs SEA), Myers (SEA @ PHI). Opponent labels are the Yahoo team id; ours is 7.",
+  "matchup": {
+    "opponent": "Team 06",
+    "opponent_name": "Error 404 Wins Not Found",
+    "my_score": 0.0,
+    "opp_score": 0.0,
+    "my_proj": 103.44,
+    "opp_proj": 106.88,
+    "win_prob": null,
+    "proj_note": "Tue 2026-12-15 after Pickens for Concepcion (was 100.55)."
+  },
+  "players": [
+    {
+      "slot": "QB",
+      "player": "Joe Milton",
+      "proj": 11.97,
+      "status": "pending",
+      "game": "Sat 5:00 vs SEA"
+    },
+    {
+      "slot": "RB",
+      "player": "Christian McCaffrey",
+      "proj": 18.45,
+      "status": "pending",
+      "game": "Thu 8:15 @ LAC"
+    },
+    {
+      "slot": "RB",
+      "player": "Aaron Jones Sr.",
+      "proj": 9.16,
+      "status": "pending",
+      "game": "Sun 8:20 vs DET"
+    },
+    {
+      "slot": "WR",
+      "player": "Tetairoa McMillan",
+      "proj": 13.39,
+      "status": "pending",
+      "game": "Sun 1:00 vs CIN"
+    },
+    {
+      "slot": "WR",
+      "player": "George Pickens",
+      "proj": 12.25,
+      "status": "pending",
+      "game": "Sun 4:25 @ LAR"
+    },
+    {
+      "slot": "TE",
+      "player": "Harold Fannin Jr.",
+      "proj": 8.7,
+      "status": "pending",
+      "game": "Sun 1:00 @ NYG"
+    },
+    {
+      "slot": "W/R/T",
+      "player": "Breece Hall",
+      "proj": 12.5,
+      "status": "pending",
+      "game": "Sun 4:05 @ ARI"
+    },
+    {
+      "slot": "K",
+      "player": "Jason Myers",
+      "proj": 8.56,
+      "status": "pending",
+      "game": "Sat 5:00 @ PHI"
+    },
+    {
+      "slot": "DEF",
+      "player": "Packers",
+      "proj": 8.46,
+      "status": "pending",
+      "game": "Sun 1:00 vs MIA"
+    },
+    {
+      "slot": "BN",
+      "player": "KC Concepcion Jr.",
+      "proj": 9.36,
+      "status": "pending",
+      "game": "Sun 1:00 @ NYG"
+    },
+    {
+      "slot": "BN",
+      "player": "Jakobi Meyers",
+      "proj": 7.98,
+      "status": "pending",
+      "game": "Sun 1:00 @ HOU"
+    },
+    {
+      "slot": "BN",
+      "player": "Dallas Goedert",
+      "proj": 4.82,
+      "status": "pending",
+      "game": "Sat 5:00 vs SEA",
+      "flag": "D"
+    },
+    {
+      "slot": "BN",
+      "player": "Courtland Sutton",
+      "proj": 5.62,
+      "status": "pending",
+      "game": "Sun 4:25 @ LV"
+    },
+    {
+      "slot": "BN",
+      "player": "Kaelon Black",
+      "proj": 4.84,
+      "status": "pending",
+      "game": "Thu 8:15 @ LAC"
+    },
+    {
+      "slot": "BN",
+      "player": "Chiefs",
+      "proj": 7.93,
+      "status": "pending",
+      "game": "Mon 8:15 vs NE"
+    },
+    {
+      "slot": "IR",
+      "player": "Tyler Shough",
+      "proj": 0.0,
+      "status": "pending",
+      "game": "Sun 1:00 @ TB",
+      "flag": "O"
+    },
+    {
+      "slot": "IR",
+      "player": "Alec Pierce",
+      "proj": 0.0,
+      "status": "pending",
+      "game": "Sun 1:00 @ TEN",
+      "flag": "IR"
+    }
+  ],
+  "transactions": [],
+  "lineup_changes": [
+    {
+      "in": "George Pickens",
+      "out": "KC Concepcion Jr.",
+      "slot": "WR",
+      "proj_delta": 2.89,
+      "why": "Pickens back from bye, 12.25 vs 9.36."
+    }
+  ],
+  "held": [
+    {
+      "player": "Packers",
+      "over": "Chiefs",
+      "why": "8.46 vs 7.93; no stream."
+    },
+    {
+      "player": "Jason Myers",
+      "over": "Justin Tucker (FA)",
+      "why": "8.56 vs 8.76, near-tied; not worth a drop."
+    }
+  ],
+  "signals": [
+    "FA QBs on waivers until Dec 16: Geno Smith 18.74, Anthony Richardson 18.23, Cam Ward 18.04 vs Milton 11.97. Claim pending Matt's OK (needs a drop; Goedert D is the candidate).",
+    "FA W/R/T best Pat Bryant 9.47; none beats a starter."
+  ]
+}

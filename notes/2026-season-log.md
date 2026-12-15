@@ -922,7 +922,7 @@ Projected **102.68 vs 111.27**, up from 76.17.
 - The Packers DEF scored 11.00. The Chiefs had 7.00 on the bench.
 - Optimal lineup: 131.10, a 90.8% efficiency. Concepcion scored 15.90 on the bench while Pickens scored 3.80 at WR. Their projections were 7.72 and 11.90, so following the projection was correct; this was variance, not an error.
 
-## Week 14 — projected 98.51 vs 103.20 (vs Team 04, Tinobabino, 7-6) · pending
+## Week 14 — **W** 79.86 to 75.94 (vs Team 04, Tinobabino, 7-6)
 *Byes: Pickens (WR). This is the last regular-season week, and the top 6 make the playoffs. Thursday: Jones (MIN @ NE).*
 
 | # | Move | Δ proj | Why |
@@ -934,8 +934,29 @@ Projected **102.68 vs 111.27**, up from 76.17.
 - Free-agent check: nobody beats a starter. The best W/R/T is Boston at 8.18 and the best TE is Higbee at 6.45.
 - **Standings after week 13:** Chase Me is 9-4. Six teams are 7-6, ranked here by points for: Tinobabino 1554.1, Mak and Jack 1439.8, **us 1317.8**, Philly Special 1306.7, Error 404 1291.0, Deanie Beenies 1274.4. A win gets us to 8-6.
 
-## Week 15 — 2026-12-20 · 🏆 Playoffs round 1
-*Not yet played. Top 6 teams qualify.*
+**Result: won 79.86–75.94. The regular season ends 8-6, 4th, and we're in the playoffs.**
+- Milton scored 2.96 on a 17.55 projection. Fannin (13.50), McMillan (15.60) and Concepcion (12.40) carried the team.
+- Optimal lineup: 100.36, a 79.6% efficiency. Three bench players outscored their starters:
+  - Meyers 19.30 vs Hall 7.10 at flex (projections 9.48 vs 11.37)
+  - Black 12.50 vs Jones 8.20 at RB (4.18 vs 9.04)
+  - Chiefs 4.00 vs Packers 0.00 at DEF (5.67 vs 5.84)
+- Each call followed the projection, so none broke a rule. This was variance.
+
+## Week 15 — projected 103.44 vs 106.88 (vs Team 06, Error 404 Wins Not Found, 5th) · 🏆 Playoffs round 1
+*No byes. Thursday: McCaffrey (SF @ LAC). Saturday: Milton and Myers (SEA @ PHI).*
+
+| # | Move | Δ proj | Why |
+|---|---|---:|---|
+| 1 | **Pickens in, Concepcion benched** (WR) | +2.89 | Pickens is back from his bye, 12.25 vs 9.36 |
+
+- **QB: Milton projects only 11.97**, against SEA on Saturday. Free agents on waivers until Dec 16:
+  - Geno Smith 18.74
+  - Anthony Richardson 18.23
+  - Cam Ward 18.04
+- A claim needs a drop. Goedert (Doubtful) is the candidate. This is pending Matt's OK.
+- Held:
+  - Packers 8.46 over Chiefs 7.93.
+  - Myers 8.56 over free-agent Tucker 8.76, which is near-tied.
 
 ## Week 16 — 2026-12-27 · 🏆 Playoffs round 2
 *Not yet played.*
