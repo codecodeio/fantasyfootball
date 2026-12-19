@@ -33,8 +33,9 @@
       "slot": "RB",
       "player": "Christian McCaffrey",
       "proj": 18.69,
-      "status": "pending",
-      "game": "Thu 8:15 @ LAC"
+      "status": "final",
+      "game": "Thu 8:15 @ LAC",
+      "actual": 24.7
     },
     {
       "slot": "RB",
@@ -60,10 +61,9 @@
     {
       "slot": "TE",
       "player": "Harold Fannin Jr.",
-      "proj": 9.21,
+      "proj": 9.45,
       "status": "pending",
-      "game": "Sun 1:00 @ NYG",
-      "flag": "Q"
+      "game": "Sun 1:00 @ NYG"
     },
     {
       "slot": "W/R/T",
@@ -111,8 +111,9 @@
       "slot": "BN",
       "player": "Kaelon Black",
       "proj": 4.95,
-      "status": "pending",
-      "game": "Thu 8:15 @ LAC"
+      "status": "final",
+      "game": "Thu 8:15 @ LAC",
+      "actual": 9.1
     },
     {
       "slot": "BN",
@@ -179,6 +180,7 @@
   "signals": [
     "Waiver claim placed Tue 12-15 with Matt's OK: add Geno Smith (18.74), drop Goedert (D). Clears Wed 12-16; if it succeeds, start Geno over Milton (11.97). Milton stays as backup QB and PHI player.",
     "FA W/R/T best Pat Bryant 9.47; none beats a starter.",
-    "Wed 12-16: claim won; Geno starting. Fannin newly Q (9.21) and Goedert gone, so there's no TE backup. Re-check after Friday report; FA TE fallback ~6.4 (Higbee)."
+    "Wed 12-16: claim won; Geno starting. Fannin newly Q (9.21) and Goedert gone, so there's no TE backup. Re-check after Friday report; FA TE fallback ~6.4 (Higbee).",
+    "Sat 12-19: Fannin cleared (no tag after Friday report), stays at TE (9.45). McCaffrey 24.70 on Thu. Live proj 116.08 vs 105.48. Lineup optimal; no changes."
   ]
 }

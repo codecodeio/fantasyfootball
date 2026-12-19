@@ -956,6 +956,7 @@ Projected **102.68 vs 111.27**, up from 76.17.
 - ✅ **Claim placed Tue 12-15 (Matt approved):** Geno Smith, dropping Goedert. It clears Wed 12-16. If it succeeds, start Geno over Milton, who stays as the backup QB and the PHI player.
 - ✅ **Wed 12-16: the claim was won.** Geno (18.12) is starting over Milton (12.02). Projected **110.46 vs 107.65**.
 - ⚠️ **Fannin is newly Q** (9.21), and with Goedert gone there's no TE backup. Re-check after the Friday report (rule 12). The free-agent TE fallback is about 6.4 (Higbee).
+- ✅ **Sat 12-19: Fannin cleared** after the Friday report and stays at TE (9.45). McCaffrey scored 24.70 on Thursday. Live projection **116.08 vs 105.48**. The lineup is optimal; no changes.
 - Held:
   - Packers 8.46 over Chiefs 7.93.
   - Myers 8.56 over free-agent Tucker 8.76, which is near-tied.
