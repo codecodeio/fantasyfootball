@@ -971,6 +971,10 @@ Projected **102.68 vs 111.27**, up from 76.17.
 
 - The argument against: Jones had more week 15 usage (8 carries, 5 targets) than Concepcion (3 targets). The gap is just over the 1-point tie line, so the projection decides.
 - **QB option, awaiting Matt's OK:** claim Fernando Mendoza (20.75 vs Geno's 16.56, +4.19) and drop Sutton (4.88). Waivers clear Wed 12-23.
+  - Points per game since week 11: Mendoza 18.79 (4 games), Milton 15.13 (5 games, from 2.96 to 31.74), Geno 14.94 (4 games). These are small samples.
+  - Matchups: Mendoza gets TEN, which allows the most points to QBs. Milton gets HOU (12th fewest) and Geno gets NE (14th fewest).
+  - Milton scored 22.80 in week 15 but left injured and is **Doubtful** for Thursday, so Geno stays in.
+- **Likely opponent, if the week 15 lead holds:** Chase Me (1st, 9-5), projected 101.66. We beat them 119.00–99.06 in week 13. The other semifinal is Mak and Jack (2) vs Tinobabino (6).
 - Held:
   - Packers 5.50 over free-agent Ravens 7.63. No one-week streams.
   - Myers 8.37 over free-agent Smyth 8.53, which is near-tied.
