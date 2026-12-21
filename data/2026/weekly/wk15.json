@@ -1,33 +1,35 @@
 {
   "season": 2026,
   "week": 15,
-  "captured_at": "2026-12-16T12:00:00-05:00",
+  "captured_at": "2026-12-21T12:00:00-05:00",
   "complete": false,
   "note": "Playoffs round 1 (4 vs 5). Lineup set Tue 2026-12-15. No byes. Thursday: McCaffrey, Black (SF @ LAC). Saturday: Myers (SEA @ PHI); Milton (bench). Opponent labels are the Yahoo team id; ours is 7.",
   "matchup": {
     "opponent": "Team 06",
     "opponent_name": "Error 404 Wins Not Found",
-    "my_score": 0.0,
-    "opp_score": 0.0,
-    "my_proj": 110.46,
-    "opp_proj": 107.65,
-    "win_prob": null,
-    "proj_note": "Wed 2026-12-16 after Geno for Milton."
+    "my_score": 131.74,
+    "opp_score": 76.68,
+    "my_proj": 131.74,
+    "opp_proj": 104.95,
+    "win_prob": 0.92,
+    "proj_note": "Mon 2026-12-21, before MNF. Live proj. Orig proj 109.43 vs 106.88."
   },
   "players": [
     {
       "slot": "QB",
       "player": "Geno Smith",
       "proj": 18.12,
-      "status": "pending",
-      "game": "Sun 4:05 @ ARI"
+      "status": "final",
+      "game": "Sun 4:05 @ ARI",
+      "actual": 13.34
     },
     {
       "slot": "BN",
       "player": "Joe Milton",
       "proj": 12.02,
-      "status": "pending",
-      "game": "Sat 5:00 vs SEA"
+      "status": "final",
+      "game": "Sat 5:00 vs SEA",
+      "actual": 22.8
     },
     {
       "slot": "RB",
@@ -41,71 +43,81 @@
       "slot": "RB",
       "player": "Aaron Jones Sr.",
       "proj": 9.25,
-      "status": "pending",
-      "game": "Sun 8:20 vs DET"
+      "status": "final",
+      "game": "Sun 8:20 vs DET",
+      "actual": 7.3
     },
     {
       "slot": "WR",
       "player": "Tetairoa McMillan",
       "proj": 13.34,
-      "status": "pending",
-      "game": "Sun 1:00 vs CIN"
+      "status": "final",
+      "game": "Sun 1:00 vs CIN",
+      "actual": 31.6
     },
     {
       "slot": "WR",
       "player": "George Pickens",
       "proj": 12.26,
-      "status": "pending",
-      "game": "Sun 4:25 @ LAR"
+      "status": "final",
+      "game": "Sun 4:25 @ LAR",
+      "actual": 11.5
     },
     {
       "slot": "TE",
       "player": "Harold Fannin Jr.",
       "proj": 9.45,
-      "status": "pending",
-      "game": "Sun 1:00 @ NYG"
+      "status": "final",
+      "game": "Sun 1:00 @ NYG",
+      "actual": 14.9
     },
     {
       "slot": "W/R/T",
       "player": "Breece Hall",
       "proj": 12.7,
-      "status": "pending",
-      "game": "Sun 4:05 @ ARI"
+      "status": "final",
+      "game": "Sun 4:05 @ ARI",
+      "actual": 5.4
     },
     {
       "slot": "K",
       "player": "Jason Myers",
       "proj": 8.56,
-      "status": "pending",
-      "game": "Sat 5:00 @ PHI"
+      "status": "final",
+      "game": "Sat 5:00 @ PHI",
+      "actual": 15.0
     },
     {
       "slot": "DEF",
       "player": "Packers",
       "proj": 8.33,
-      "status": "pending",
-      "game": "Sun 1:00 vs MIA"
+      "status": "final",
+      "game": "Sun 1:00 vs MIA",
+      "actual": 8.0
     },
     {
       "slot": "BN",
       "player": "KC Concepcion Jr.",
       "proj": 9.78,
-      "status": "pending",
-      "game": "Sun 1:00 @ NYG"
+      "status": "final",
+      "game": "Sun 1:00 @ NYG",
+      "actual": 4.6
     },
     {
       "slot": "BN",
       "player": "Jakobi Meyers",
       "proj": 8.0,
-      "status": "pending",
-      "game": "Sun 1:00 @ HOU"
+      "status": "final",
+      "game": "Sun 1:00 @ HOU",
+      "actual": 0.0
     },
     {
       "slot": "BN",
       "player": "Courtland Sutton",
       "proj": 5.72,
-      "status": "pending",
-      "game": "Sun 4:25 @ LV"
+      "status": "final",
+      "game": "Sun 4:25 @ LV",
+      "actual": 3.1
     },
     {
       "slot": "BN",
@@ -126,17 +138,19 @@
       "slot": "IR",
       "player": "Tyler Shough",
       "proj": 0.0,
-      "status": "pending",
+      "status": "final",
       "game": "Sun 1:00 @ TB",
-      "flag": "O"
+      "flag": "O",
+      "actual": 0.0
     },
     {
       "slot": "IR",
       "player": "Alec Pierce",
       "proj": 0.0,
-      "status": "pending",
+      "status": "final",
       "game": "Sun 1:00 @ TEN",
-      "flag": "IR"
+      "flag": "IR",
+      "actual": 0.0
     }
   ],
   "transactions": [
@@ -181,6 +195,7 @@
     "Waiver claim placed Tue 12-15 with Matt's OK: add Geno Smith (18.74), drop Goedert (D). Clears Wed 12-16; if it succeeds, start Geno over Milton (11.97). Milton stays as backup QB and PHI player.",
     "FA W/R/T best Pat Bryant 9.47; none beats a starter.",
     "Wed 12-16: claim won; Geno starting. Fannin newly Q (9.21) and Goedert gone, so there's no TE backup. Re-check after Friday report; FA TE fallback ~6.4 (Higbee).",
-    "Sat 12-19: Fannin cleared (no tag after Friday report), stays at TE (9.45). McCaffrey 24.70 on Thu. Live proj 116.08 vs 105.48. Lineup optimal; no changes."
+    "Sat 12-19: Fannin cleared (no tag after Friday report), stays at TE (9.45). McCaffrey 24.70 on Thu. Live proj 116.08 vs 105.48. Lineup optimal; no changes.",
+    "Mon 12-21: lead 131.74-76.68, our starters done; opponent has Walker (19.97) and Downs (8.30) in KC-NE tonight. Milton 22.80 on the bench vs Geno 13.34 (2 fumbles lost); followed projection."
   ]
 }

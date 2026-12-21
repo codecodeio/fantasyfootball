@@ -1,0 +1,167 @@
+{
+  "season": 2026,
+  "week": 16,
+  "captured_at": "2026-12-21T12:00:00-05:00",
+  "complete": false,
+  "note": "Playoffs round 2, pending the week 15 final. No byes. Friday: Packers 1:00, Myers 8:15. Opponent not set yet.",
+  "matchup": {
+    "opponent": null,
+    "opponent_name": null,
+    "my_score": 0.0,
+    "opp_score": 0.0,
+    "my_proj": 104.15,
+    "opp_proj": null,
+    "win_prob": null,
+    "proj_note": "Mon 2026-12-21 after Concepcion for Jones."
+  },
+  "players": [
+    {
+      "slot": "QB",
+      "player": "Geno Smith",
+      "proj": 16.56,
+      "status": "pending",
+      "game": "Sun 1:00 vs NE"
+    },
+    {
+      "slot": "RB",
+      "player": "Christian McCaffrey",
+      "proj": 16.23,
+      "status": "pending",
+      "game": "Sun 4:25 @ KC"
+    },
+    {
+      "slot": "RB",
+      "player": "Breece Hall",
+      "proj": 12.52,
+      "status": "pending",
+      "game": "Sun 1:00 vs NE"
+    },
+    {
+      "slot": "WR",
+      "player": "Tetairoa McMillan",
+      "proj": 12.08,
+      "status": "pending",
+      "game": "Sun 1:00 @ PIT"
+    },
+    {
+      "slot": "WR",
+      "player": "George Pickens",
+      "proj": 13.32,
+      "status": "pending",
+      "game": "Sun 8:20 vs JAX"
+    },
+    {
+      "slot": "TE",
+      "player": "Harold Fannin Jr.",
+      "proj": 9.5,
+      "status": "pending",
+      "game": "Sun 1:00 @ BAL"
+    },
+    {
+      "slot": "W/R/T",
+      "player": "KC Concepcion Jr.",
+      "proj": 10.07,
+      "status": "pending",
+      "game": "Sun 1:00 @ BAL"
+    },
+    {
+      "slot": "K",
+      "player": "Jason Myers",
+      "proj": 8.37,
+      "status": "pending",
+      "game": "Fri 8:15 vs LAR"
+    },
+    {
+      "slot": "DEF",
+      "player": "Packers",
+      "proj": 5.5,
+      "status": "pending",
+      "game": "Fri 1:00 @ CHI"
+    },
+    {
+      "slot": "BN",
+      "player": "Aaron Jones Sr.",
+      "proj": 8.9,
+      "status": "pending",
+      "game": "Sat 8:00 vs WAS"
+    },
+    {
+      "slot": "BN",
+      "player": "Joe Milton",
+      "proj": 10.72,
+      "status": "pending",
+      "game": "Thu 8:15 vs HOU",
+      "flag": "D"
+    },
+    {
+      "slot": "BN",
+      "player": "Jakobi Meyers",
+      "proj": 9.51,
+      "status": "pending",
+      "game": "Sun 8:20 @ DAL"
+    },
+    {
+      "slot": "BN",
+      "player": "Courtland Sutton",
+      "proj": 4.88,
+      "status": "pending",
+      "game": "Fri 4:30 vs BUF"
+    },
+    {
+      "slot": "BN",
+      "player": "Kaelon Black",
+      "proj": 4.29,
+      "status": "pending",
+      "game": "Sun 4:25 @ KC"
+    },
+    {
+      "slot": "BN",
+      "player": "Chiefs",
+      "proj": 4.88,
+      "status": "pending",
+      "game": "Sun 4:25 vs SF"
+    },
+    {
+      "slot": "IR",
+      "player": "Tyler Shough",
+      "proj": 0.85,
+      "status": "pending",
+      "game": "Sun 1:00 vs ARI",
+      "flag": "O"
+    },
+    {
+      "slot": "IR",
+      "player": "Alec Pierce",
+      "proj": 0.0,
+      "status": "pending",
+      "game": "Sat 4:30 vs CIN",
+      "flag": "IR"
+    }
+  ],
+  "transactions": [],
+  "lineup_changes": [
+    {
+      "in": "KC Concepcion Jr.",
+      "out": "Aaron Jones Sr.",
+      "slot": "W/R/T",
+      "proj_delta": 1.17,
+      "why": "10.07 vs 8.90; Hall moved from flex to RB. Usage favours Jones (8 car, 5 tgt vs 3 tgt in wk 15), but the gap is over 1 pt."
+    }
+  ],
+  "held": [
+    {
+      "player": "Packers",
+      "over": "Ravens (FA)",
+      "why": "5.50 vs 7.63; no one-week streams (Matt 2026-11-25)."
+    },
+    {
+      "player": "Jason Myers",
+      "over": "Charlie Smyth (FA)",
+      "why": "8.37 vs 8.53, near-tied."
+    }
+  ],
+  "signals": [
+    "Fernando Mendoza (LV, waivers to Wed 12-23) projects 20.75 vs Geno 16.56 (+4.19). Proposed: claim him, drop Sutton. Awaiting Matt's OK.",
+    "FA W/R/T best Harrison Wallace III 9.08; none beats a starter."
+  ]
+}

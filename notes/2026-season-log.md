@@ -960,9 +960,20 @@ Projected **102.68 vs 111.27**, up from 76.17.
 - Held:
   - Packers 8.46 over Chiefs 7.93.
   - Myers 8.56 over free-agent Tucker 8.76, which is near-tied.
+- **Mon 12-21, before the last game:** leading **131.74 to 76.68**, with all our starters done. The opponent has Walker (19.97) and Downs (8.30) left tonight. McMillan scored 31.60. Milton scored 22.80 on the bench against Geno's 13.34, but the call followed the projection.
 
-## Week 16 — 2026-12-27 · 🏆 Playoffs round 2
-*Not yet played.*
+## Week 16 — projected 104.15 (opponent not set) · 🏆 Playoffs round 2
+*Pending the week 15 final. No byes. Friday: Packers 1:00 and Myers 8:15.*
+
+| # | Move | Δ proj | Why |
+|---|---|---:|---|
+| 1 | **Concepcion in, Jones benched** (W/R/T; Hall moves to RB) | +1.17 | 10.07 vs 8.90 |
+
+- The argument against: Jones had more week 15 usage (8 carries, 5 targets) than Concepcion (3 targets). The gap is just over the 1-point tie line, so the projection decides.
+- **QB option, awaiting Matt's OK:** claim Fernando Mendoza (20.75 vs Geno's 16.56, +4.19) and drop Sutton (4.88). Waivers clear Wed 12-23.
+- Held:
+  - Packers 5.50 over free-agent Ravens 7.63. No one-week streams.
+  - Myers 8.37 over free-agent Smyth 8.53, which is near-tied.
 
 ## Week 17 — 2027-01-03 · 🏆 Final
 *Not yet played.* ⚠️ **Capture this week at minimum**, even if the season's logging lapses.
