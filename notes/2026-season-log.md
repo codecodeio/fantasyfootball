@@ -970,7 +970,7 @@ Projected **102.68 vs 111.27**, up from 76.17.
 | 1 | **Concepcion in, Jones benched** (W/R/T; Hall moves to RB) | +1.17 | 10.07 vs 8.90 |
 
 - The argument against: Jones had more week 15 usage (8 carries, 5 targets) than Concepcion (3 targets). The gap is just over the 1-point tie line, so the projection decides.
-- **QB option, awaiting Matt's OK:** claim Fernando Mendoza (20.75 vs Geno's 16.56, +4.19) and drop Sutton (4.88). Waivers clear Wed 12-23.
+- ✅ **Claim placed Mon 12-21 (Matt approved):** Fernando Mendoza (20.75 vs Geno's 16.56, +4.19), dropping Sutton (4.88). It clears Wed 12-23; we're 10th in priority. If it succeeds, start Mendoza over Geno.
   - Points per game since week 11: Mendoza 18.79 (4 games), Milton 15.13 (5 games, from 2.96 to 31.74), Geno 14.94 (4 games). These are small samples.
   - Matchups: Mendoza gets TEN, which allows the most points to QBs. Milton gets HOU (12th fewest) and Geno gets NE (14th fewest).
   - Milton scored 22.80 in week 15 but left injured and is **Doubtful** for Thursday, so Geno stays in.
