@@ -1,18 +1,19 @@
 {
   "season": 2026,
   "week": 15,
-  "captured_at": "2026-12-21T12:00:00-05:00",
-  "complete": false,
+  "captured_at": "2026-12-24T12:00:00-05:00",
+  "complete": true,
   "note": "Playoffs round 1 (4 vs 5). Lineup set Tue 2026-12-15. No byes. Thursday: McCaffrey, Black (SF @ LAC). Saturday: Myers (SEA @ PHI); Milton (bench). Opponent labels are the Yahoo team id; ours is 7.",
   "matchup": {
     "opponent": "Team 06",
     "opponent_name": "Error 404 Wins Not Found",
     "my_score": 131.74,
-    "opp_score": 76.68,
+    "opp_score": 102.08,
     "my_proj": 131.74,
-    "opp_proj": 104.95,
-    "win_prob": 0.92,
-    "proj_note": "Mon 2026-12-21, before MNF. Live proj. Orig proj 109.43 vs 106.88."
+    "opp_proj": 102.08,
+    "win_prob": 1.0,
+    "proj_note": "Final. Orig proj 109.43 vs 107.03. Advances to semifinal vs Mak and Jack (2nd).",
+    "result": "W"
   },
   "players": [
     {
@@ -131,8 +132,9 @@
       "slot": "BN",
       "player": "Chiefs",
       "proj": 7.63,
-      "status": "pending",
-      "game": "Mon 8:15 vs NE"
+      "status": "final",
+      "game": "Mon 8:15 vs NE",
+      "actual": 6.0
     },
     {
       "slot": "IR",
@@ -196,6 +198,7 @@
     "FA W/R/T best Pat Bryant 9.47; none beats a starter.",
     "Wed 12-16: claim won; Geno starting. Fannin newly Q (9.21) and Goedert gone, so there's no TE backup. Re-check after Friday report; FA TE fallback ~6.4 (Higbee).",
     "Sat 12-19: Fannin cleared (no tag after Friday report), stays at TE (9.45). McCaffrey 24.70 on Thu. Live proj 116.08 vs 105.48. Lineup optimal; no changes.",
-    "Mon 12-21: lead 131.74-76.68, our starters done; opponent has Walker (19.97) and Downs (8.30) in KC-NE tonight. Milton 22.80 on the bench vs Geno 13.34 (2 fumbles lost); followed projection."
+    "Mon 12-21: lead 131.74-76.68, our starters done; opponent has Walker (19.97) and Downs (8.30) in KC-NE tonight. Milton 22.80 on the bench vs Geno 13.34 (2 fumbles lost); followed projection.",
+    "Final: W 131.74-102.08. Optimal 144.9: Milton 22.80 (bench) vs Geno 13.34; Black 9.10 vs Hall 5.40 at flex. Both followed projection (Geno 17.47 vs Milton 12.21; Hall 12.35 vs Black 5.00). Efficiency 90.9%."
   ]
 }

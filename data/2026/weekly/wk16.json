@@ -1,130 +1,132 @@
 {
   "season": 2026,
   "week": 16,
-  "captured_at": "2026-12-21T12:00:00-05:00",
+  "captured_at": "2026-12-24T12:00:00-05:00",
   "complete": false,
-  "note": "Playoffs round 2, pending the week 15 final. No byes. Friday: Packers 1:00, Myers 8:15. Opponent not set yet.",
+  "note": "Playoffs semifinal vs Mak and Jack (2nd, 8-6). No byes. Friday: Packers 1:00, Myers 8:15. Opponent labels are the Yahoo team id; ours is 7.",
   "matchup": {
-    "opponent": null,
-    "opponent_name": null,
+    "opponent": "Team 10",
+    "opponent_name": "Mak and Jack",
     "my_score": 0.0,
     "opp_score": 0.0,
-    "my_proj": 104.15,
-    "opp_proj": null,
+    "my_proj": 107.5,
+    "opp_proj": 106.77,
     "win_prob": null,
-    "proj_note": "Mon 2026-12-21 after Concepcion for Jones."
+    "proj_note": "Thu 2026-12-24 after Mendoza for Geno and Meyers for Concepcion. Yahoo pre-swap: 104.22 vs 106.77, 48%."
   },
   "players": [
     {
       "slot": "QB",
-      "player": "Geno Smith",
-      "proj": 16.56,
+      "player": "Fernando Mendoza",
+      "proj": 20.49,
       "status": "pending",
-      "game": "Sun 1:00 vs NE"
+      "game": "Sun 4:05 vs TEN"
     },
     {
       "slot": "RB",
       "player": "Christian McCaffrey",
-      "proj": 16.23,
+      "proj": 17.21,
       "status": "pending",
       "game": "Sun 4:25 @ KC"
     },
     {
       "slot": "RB",
       "player": "Breece Hall",
-      "proj": 12.52,
+      "proj": 10.9,
       "status": "pending",
       "game": "Sun 1:00 vs NE"
     },
     {
       "slot": "WR",
       "player": "Tetairoa McMillan",
-      "proj": 12.08,
+      "proj": 12.57,
       "status": "pending",
       "game": "Sun 1:00 @ PIT"
     },
     {
       "slot": "WR",
       "player": "George Pickens",
-      "proj": 13.32,
+      "proj": 13.58,
       "status": "pending",
       "game": "Sun 8:20 vs JAX"
     },
     {
       "slot": "TE",
       "player": "Harold Fannin Jr.",
-      "proj": 9.5,
+      "proj": 9.8,
       "status": "pending",
       "game": "Sun 1:00 @ BAL"
     },
     {
       "slot": "W/R/T",
-      "player": "KC Concepcion Jr.",
-      "proj": 10.07,
+      "player": "Jakobi Meyers",
+      "proj": 9.16,
       "status": "pending",
-      "game": "Sun 1:00 @ BAL"
+      "game": "Sun 8:20 @ DAL"
     },
     {
       "slot": "K",
       "player": "Jason Myers",
-      "proj": 8.37,
+      "proj": 8.24,
       "status": "pending",
       "game": "Fri 8:15 vs LAR"
     },
     {
       "slot": "DEF",
       "player": "Packers",
-      "proj": 5.5,
+      "proj": 5.55,
       "status": "pending",
       "game": "Fri 1:00 @ CHI"
     },
     {
       "slot": "BN",
-      "player": "Aaron Jones Sr.",
-      "proj": 8.9,
+      "player": "Geno Smith",
+      "proj": 16.73,
       "status": "pending",
-      "game": "Sat 8:00 vs WAS"
+      "game": "Sun 1:00 vs NE"
+    },
+    {
+      "slot": "BN",
+      "player": "KC Concepcion Jr.",
+      "proj": 9.64,
+      "status": "pending",
+      "game": "Sun 1:00 @ BAL",
+      "flag": "Q"
+    },
+    {
+      "slot": "BN",
+      "player": "Aaron Jones Sr.",
+      "proj": 9.42,
+      "status": "pending",
+      "game": "Sat 8:00 vs WAS",
+      "flag": "Q"
     },
     {
       "slot": "BN",
       "player": "Joe Milton",
-      "proj": 10.72,
+      "proj": 0.0,
       "status": "pending",
       "game": "Thu 8:15 vs HOU",
-      "flag": "D"
-    },
-    {
-      "slot": "BN",
-      "player": "Jakobi Meyers",
-      "proj": 9.51,
-      "status": "pending",
-      "game": "Sun 8:20 @ DAL"
-    },
-    {
-      "slot": "BN",
-      "player": "Courtland Sutton",
-      "proj": 4.88,
-      "status": "pending",
-      "game": "Fri 4:30 vs BUF"
+      "flag": "IR"
     },
     {
       "slot": "BN",
       "player": "Kaelon Black",
-      "proj": 4.29,
+      "proj": 4.34,
       "status": "pending",
       "game": "Sun 4:25 @ KC"
     },
     {
       "slot": "BN",
       "player": "Chiefs",
-      "proj": 4.88,
+      "proj": 4.86,
       "status": "pending",
       "game": "Sun 4:25 vs SF"
     },
     {
       "slot": "IR",
       "player": "Tyler Shough",
-      "proj": 0.85,
+      "proj": 0.0,
       "status": "pending",
       "game": "Sun 1:00 vs ARI",
       "flag": "O"
@@ -144,7 +146,7 @@
       "type": "waiver_claim",
       "player": "Fernando Mendoza",
       "drop": "Courtland Sutton",
-      "status": "pending",
+      "status": "won",
       "why": "20.75 vs Geno 16.56 (+4.19); TEN allows the most points to QBs. Matt approved. Clears Wed 2026-12-23."
     }
   ],
@@ -155,6 +157,20 @@
       "slot": "W/R/T",
       "proj_delta": 1.17,
       "why": "10.07 vs 8.90; Hall moved from flex to RB. Usage favours Jones (8 car, 5 tgt vs 3 tgt in wk 15), but the gap is over 1 pt."
+    },
+    {
+      "in": "Fernando Mendoza",
+      "out": "Geno Smith",
+      "slot": "QB",
+      "proj_delta": 3.76,
+      "why": "Claim won; 20.49 vs 16.73."
+    },
+    {
+      "in": "Jakobi Meyers",
+      "out": "KC Concepcion Jr.",
+      "slot": "W/R/T",
+      "proj_delta": -0.48,
+      "why": "Near-tied: Concepcion Q 9.64, Jones Q 9.42, Meyers healthy 9.16. Rules 4 and 10: Meyers had 5 targets vs 3, and needs no Sunday swap. Re-check Concepcion after the Friday report (rule 12)."
     }
   ],
   "held": [
@@ -173,6 +189,6 @@
     "Fernando Mendoza (LV, waivers to Wed 12-23) projects 20.75 vs Geno 16.56 (+4.19). Claim placed Mon 12-21, dropping Sutton.",
     "FA W/R/T best Harrison Wallace III 9.08; none beats a starter.",
     "QB form since wk 11 (per game): Mendoza 18.79 (4 g), Milton 15.13 (5 g, range 2.96-31.74), Geno 14.94 (4 g). Matchups: TEN most pts allowed to QB; HOU 12th fewest; NE 14th fewest. Milton left wk 15 injured, Doubtful for Thu. Geno stays in; Mendoza claim placed Mon 12-21; start him if won.",
-    "Likely opponent if wk 15 holds: Chase Me (1st, 9-5), proj 101.66 on Mon 12-21; Lawrence and Irving both O. Other semi: Mak and Jack (2) vs Tinobabino (6). Reseeding appears off."
+    "Thu 12-24: claim won. Opponent is Mak and Jack, not Chase Me. Bracket seeding paired 1 vs 6 (Chase Me vs Tinobabino), so my Monday bracket read was wrong. Milton now IR-designated; IR slots full."
   ]
 }

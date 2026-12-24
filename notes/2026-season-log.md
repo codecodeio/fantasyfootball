@@ -942,7 +942,7 @@ Projected **102.68 vs 111.27**, up from 76.17.
   - Chiefs 4.00 vs Packers 0.00 at DEF (5.67 vs 5.84)
 - Each call followed the projection, so none broke a rule. This was variance.
 
-## Week 15 — projected 110.46 vs 107.65 (vs Team 06, Error 404 Wins Not Found, 5th) · 🏆 Playoffs round 1
+## Week 15 — **W** 131.74 to 102.08 (vs Team 06, Error 404 Wins Not Found, 5th) · 🏆 Playoffs round 1
 *No byes. Thursday: McCaffrey (SF @ LAC). Saturday: Milton and Myers (SEA @ PHI).*
 
 | # | Move | Δ proj | Why |
@@ -960,9 +960,15 @@ Projected **102.68 vs 111.27**, up from 76.17.
 - Held:
   - Packers 8.46 over Chiefs 7.93.
   - Myers 8.56 over free-agent Tucker 8.76, which is near-tied.
+
+**Result: won 131.74–102.08. We're through to the semifinal against Mak and Jack.**
+- Optimal lineup: 144.9, a 90.9% efficiency.
+  - Milton scored 22.80 on the bench against Geno's 13.34 (projections 12.21 vs 17.47).
+  - Black scored 9.10 against Hall's 5.40 at flex (projections 5.00 vs 12.35).
+- Both calls followed the projection.
 - **Mon 12-21, before the last game:** leading **131.74 to 76.68**, with all our starters done. The opponent has Walker (19.97) and Downs (8.30) left tonight. McMillan scored 31.60. Milton scored 22.80 on the bench against Geno's 13.34, but the call followed the projection.
 
-## Week 16 — projected 104.15 (opponent not set) · 🏆 Playoffs round 2
+## Week 16 — projected 107.50 vs 106.77 (vs Team 10, Mak and Jack, 2nd) · 🏆 Playoffs round 2
 *Pending the week 15 final. No byes. Friday: Packers 1:00 and Myers 8:15.*
 
 | # | Move | Δ proj | Why |
@@ -974,7 +980,14 @@ Projected **102.68 vs 111.27**, up from 76.17.
   - Points per game since week 11: Mendoza 18.79 (4 games), Milton 15.13 (5 games, from 2.96 to 31.74), Geno 14.94 (4 games). These are small samples.
   - Matchups: Mendoza gets TEN, which allows the most points to QBs. Milton gets HOU (12th fewest) and Geno gets NE (14th fewest).
   - Milton scored 22.80 in week 15 but left injured and is **Doubtful** for Thursday, so Geno stays in.
-- **Likely opponent, if the week 15 lead holds:** Chase Me (1st, 9-5), projected 101.66. We beat them 119.00–99.06 in week 13. The other semifinal is Mak and Jack (2) vs Tinobabino (6).
+- ❌ **The opponent is Mak and Jack (2nd), not Chase Me.** I misread the bracket on Monday. The other semifinal is Chase Me (1) vs Tinobabino (6).
+- ✅ **Thu 12-24: the claim was won.** Mendoza (20.49) is starting over Geno (16.73), +3.76.
+- **Flex: Meyers in, Concepcion benched** (−0.48). It's near-tied: Concepcion is Q at 9.64, Jones is Q at 9.42, and Meyers is healthy at 9.16.
+  - Rule 4: Meyers had 5 targets last week to Concepcion's 3.
+  - Rule 10: Meyers doesn't need a Sunday swap.
+  - Re-check Concepcion after the Friday report (rule 12).
+- Projected **107.50 vs 106.77**. Before the swaps, Yahoo had us at 104.22, a 48% chance.
+- Milton is now on IR, and both IR slots are full.
 - Held:
   - Packers 5.50 over free-agent Ravens 7.63. No one-week streams.
   - Myers 8.37 over free-agent Smyth 8.53, which is near-tied.
